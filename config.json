@@ -308,7 +308,7 @@
     },
     {
       "id": "verano",
-      "name": "Verano julio",
+      "name": "Verano agosto",
       "origins": [
         "MAD",
         "LPA",
@@ -350,11 +350,15 @@
         "max": 16
       },
       "dates": {
-        "from": "2027-07-09",
-        "to": "2027-07-11"
+        "from": "2027-08-01",
+        "to": "2027-08-31"
       },
       "stops": "max1",
       "weekdays": [
+        0,
+        1,
+        2,
+        3,
         4,
         5,
         6
@@ -410,7 +414,6 @@
       },
       "stops": "max1",
       "weekdays": [
-        0,
         4,
         5,
         6

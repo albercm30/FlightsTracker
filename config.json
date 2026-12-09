@@ -521,11 +521,11 @@
         "max": 7
       },
       "dates": {
-        "months": 6
+        "months": 3
       },
       "stops": "any",
       "weekdays": [],
-      "max_price": null,
+      "max_price": 800.0,
       "enabled": true
     }
   ]

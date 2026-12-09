@@ -500,6 +500,33 @@
       "weekdays": [],
       "max_price": 450.0,
       "enabled": true
+    },
+    {
+      "id": "kings",
+      "name": "Kings",
+      "origins": [
+        "MAD",
+        "LPA",
+        "BCN",
+        "TCI"
+      ],
+      "destinations": [
+        "ADL",
+        "PER"
+      ],
+      "trip": "ow",
+      "stay": {
+        "type": "nights",
+        "min": 3,
+        "max": 7
+      },
+      "dates": {
+        "months": 6
+      },
+      "stops": "any",
+      "weekdays": [],
+      "max_price": null,
+      "enabled": true
     }
   ]
 }
